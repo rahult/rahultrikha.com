@@ -2,13 +2,14 @@
 
 The front door for Rahul Trikha's corner of the internet. A single hand-built page —
 no framework, no build step, no trackers — that introduces you and links out to the
-projects living on your subdomains:
+projects:
 
 | Site | What it is |
 | --- | --- |
 | [blog.rahultrikha.com](https://blog.rahultrikha.com/) | *Lazily Evaluated Thoughts* — the blog (moved off the root domain) |
 | [tower.rahultrikha.com](https://tower.rahultrikha.com/) | Local-only control board for supervising coding agents |
-| [keg.rahultrikha.com](https://keg.rahultrikha.com/) | Native container management for Apple Silicon Macs |
+| [rocket.rahultrikha.com](https://rocket.rahultrikha.com/) | Elixir framework for durable AI agents on Erlang/OTP |
+| [runkeg.com](https://runkeg.com/) | Containers, isolated agent workspaces, and reviewed releases |
 | [folio.rahultrikha.com](https://folio.rahultrikha.com/) | The review gate for agent-written Markdown |
 | [remembero.rahultrikha.com](https://remembero.rahultrikha.com/) | Durable, proof-carrying memory for AI agents |
 
