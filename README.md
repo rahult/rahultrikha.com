@@ -18,7 +18,8 @@ projects:
 ```
 index.html    the whole page
 styles.css    design system (colors + fonts are CSS variables at the top)
-script.js     theme toggle + reveal-on-scroll (page works fine without JS)
+script.js     animation, written against Motion (page works fine without JS)
+vendor/       motion.min.js — Motion 15.0.2, self-hosted so no third-party requests
 screenshots/  hero shots of each project site (shown on the project cards)
 favicon.svg   RT monogram
 404.html      custom not-found page
@@ -35,13 +36,10 @@ python3 -m http.server 8000
 # → http://localhost:8000
 ```
 
-Append `?theme=dark` or `?theme=light` to a URL to preview a theme without
-touching your saved preference.
-
 ## Common edits
 
 **Add a project** — open `index.html`, find the `To add a project` comment inside
-the projects grid, copy one `<a class="card">` block, and edit the link, title,
+the projects stack, copy one `<article class="project-card">` block, and edit the link, title,
 URL, description, tags, and the small SVG glyph.
 
 **Change colors** — edit the CSS variables at the top of `styles.css`

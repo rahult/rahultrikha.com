@@ -5,24 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>404 — Rahul Trikha</title>
   <meta name="robots" content="noindex">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="styles.css">
-  <script>
-    (function () {
-      var theme = null;
-      try { theme = localStorage.getItem('theme'); } catch (e) {}
-      if (theme !== 'dark' && theme !== 'light') {
-        theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-      }
-      document.documentElement.dataset.theme = theme;
-    })();
-  </script>
+  <meta name="theme-color" content="#111011">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
   <main class="notfound">
-    <p class="kicker">404</p>
-    <h1>This thunk was never forced.</h1>
-    <p>There’s nothing at this address. <a href="/">Back to the front door →</a></p>
+    <p class="card-label">404</p>
+    <h1 class="hero-title">This thunk was never forced.</h1>
+    <p class="hero-intro">There’s nothing at this address. <a href="/">Back to the front door →</a></p>
   </main>
 </body>
 </html>
